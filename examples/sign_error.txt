@@ -1,0 +1,5 @@
+# Solve 2x + 3 = 11 (with a mistake on line 3)
+2x + 3 = 11
+2x = 11 + 3
+2x = 14
+x = 7
